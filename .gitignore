@@ -1,0 +1,12 @@
+# venvs / cache / IDE
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# typical build logs
+*.log
