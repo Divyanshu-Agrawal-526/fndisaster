@@ -1,0 +1,24 @@
+
+# --- FastAPI + server ---
+fastapi
+uvicorn[standard]
+python-multipart          # file uploads
+
+# --- Core ML stack ---
+numpy
+scikit-learn
+joblib
+dill
+
+# --- NLP / NER / geotagging ---
+spacy
+geopy
+
+# --- Explainability (used by backend/app/explain.py) ---
+lime
+
+# --- Persistence / future trends & alerts DB (db.py, models_db.py) ---
+sqlalchemy
+
+# --- Convenience ---
+requests                  # (optional) if you decide to call external HTTP APIs
